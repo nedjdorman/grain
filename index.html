@@ -423,25 +423,44 @@ const SIMS={
  provia:{n:'Provia / Standard',con:.08,sat:1.05},
  velvia:{n:'Velvia / Vivid',con:.28,sat:1.32,hs:{g:-4},ss:{r:1.08,g:1.15,b:1.2},ls:{g:-.06,b:-.12},st:[.01,0,.015]},
  astia:{n:'Astia / Soft',con:-.06,sat:1.12,ss:{o:.94,b:1.1},ls:{o:.05},ht:[.008,.004,0]},
- chrome:{n:'Classic Chrome',con:.18,toe:.06,sat:.78,hs:{r:5,g:-10,b:-9},ss:{r:.85,o:.9,y:.72,g:.62,a:.75,b:.85,p:.8,m:.8},ls:{r:-.04,g:-.08,b:-.12},st:[-.01,.004,.012],ht:[.012,.006,-.008]},
+ chrome:{n:'Classic Chrome',con:.16,toe:.02,sat:.78,hs:{r:5,g:-10,b:-9},ss:{r:.85,o:.9,y:.72,g:.62,a:.75,b:.85,p:.8,m:.8},ls:{r:-.04,g:-.08,b:-.12},st:[-.01,.004,.012],ht:[.012,.006,-.008]},
  proneghi:{n:'Pro Neg. Hi',con:.12,sat:.92,ss:{o:.9},ls:{o:.04}},
  pronegstd:{n:'Pro Neg. Std',con:-.12,sat:.82,ss:{g:.85},ls:{o:.05}},
- classicneg:{n:'Classic Neg.',con:.3,toe:.08,sat:.82,hs:{r:-4,o:4,y:6,g:18,a:5,b:-8},ss:{r:.95,y:.8,g:.7,a:.9,b:.9},ls:{g:-.08,b:-.1},st:[-.015,.005,.02],ht:[.015,.01,-.01]},
- nostalgic:{n:'Nostalgic Neg.',con:.12,toe:.06,sat:1,ss:{b:.85,a:.85},ls:{o:.05,y:.05},st:[.01,0,-.005],ht:[.03,.016,-.01]},
+ classicneg:{n:'Classic Neg.',con:.22,toe:.02,sat:.82,hs:{r:-4,o:4,y:6,g:18,a:5,b:-8},ss:{r:.95,y:.8,g:.7,a:.9,b:.9},ls:{g:-.08,b:-.1},st:[-.015,.005,.02],ht:[.015,.01,-.01]},
+ nostalgic:{n:'Nostalgic Neg.',con:.12,toe:.02,sat:1,ss:{b:.85,a:.85},ls:{o:.05,y:.05},st:[.01,0,-.005],ht:[.03,.016,-.01]},
  eterna:{n:'Eterna / Cinema',con:-.28,sat:.66,hs:{g:12,a:5,b:-6},ss:{o:.9,g:.7},st:[-.01,.01,.015],ht:[.008,.004,-.004]},
- bleach:{n:'Eterna Bleach Bypass',con:.4,sat:.42,bb:.5,st:[0,.005,.01]},
+ bleach:{n:'Eterna Bleach Bypass',con:.24,sat:.5,bb:.35,st:[0,.005,.01]},
  reala:{n:'Reala Ace',con:.14,sat:1.08,ss:{r:1.03}},
  acros:{n:'Acros',mono:1,mw:[.25,.65,.1],con:.25,toe:.04},
  acrosye:{n:'Acros + Ye',mono:1,mw:[.38,.55,.07],con:.27,toe:.04},
  acrosr:{n:'Acros + R',mono:1,mw:[.6,.35,.05],con:.3,toe:.04},
  acrosg:{n:'Acros + G',mono:1,mw:[.15,.75,.1],con:.25},
  mono:{n:'Monochrome',mono:1,con:.08},
- sepia:{n:'Sepia',mono:1,con:.1,sep:1}
+ sepia:{n:'Sepia',mono:1,con:.2,sep:1,mw:[.35,.55,.1],fd:.12},
+ // film stocks, tuned for iPhone photos. d is the line under the filter's name
+ portra:{n:'Portra 400',d:'Soft, true skin',con:.15,sat:.97,fd:.13,hs:{g:-12,a:-4,b:-7},ss:{o:.98,y:.9,g:.76,a:.9,b:.94,p:.9,m:.9},ls:{o:.04,b:.04},st:[-.001,.002,.004],ht:[.009,.004,-.006]},
+ kchrome:{n:'Kodachrome 64',d:'Rich reds, deep blue',con:.27,sat:1.04,hs:{r:2,y:-5,g:-6,b:-5},ss:{r:1.1,y:1.02,g:.78,a:.85,b:1.02},ls:{r:-.1,g:-.1,a:-.1,b:-.2},st:[.003,0,.004],ht:[.007,.003,-.004]},
+ gold:{n:'Gold 200',d:'Golden and nostalgic',con:.17,sat:1.05,fd:.16,hs:{r:4,y:-7,g:-16,b:-8},ss:{o:1.05,y:1.1,g:.82,a:.86,b:.88},ls:{o:.03,y:-.02},st:[.006,.002,-.004],ht:[.02,.011,-.018]},
+ reggie:{n:'Portra 160',d:'Light and airy',con:-.02,sat:.86,fd:.26,hs:{g:-6,b:-14},ss:{r:.92,y:.82,g:.66,a:.9,b:.88},ls:{o:.08,y:.05,b:.1},st:[-.004,.004,.008],ht:[.008,.002,-.002]},
+ americana:{n:'Americana',d:'Faded amber road trip',con:.16,sat:.88,fd:.34,hs:{r:7,y:-10,g:-20,b:-16},ss:{o:1.05,y:1,g:.62,a:.7,b:.62,m:.8},ls:{b:-.05},st:[.013,.002,.001],ht:[.026,.011,-.02]},
+ superia:{n:'Superia 800',d:'Crisp, green shadows',con:.22,sat:1.02,fd:.1,hs:{r:-4,y:4,g:14,a:4,b:-4},ss:{r:1.05,y:.92,g:.86,b:.95},ls:{g:-.08,b:-.1},st:[-.012,.006,.005],ht:[.006,.002,.001]},
+ pacific:{n:'Pacific',d:'Teal seas, cool air',con:.2,sat:.98,fd:.1,hs:{g:18,a:-4,b:-16},ss:{y:.8,g:.72,a:1.12,b:1.08},ls:{a:-.04,b:-.05},st:[-.014,.004,.013],ht:[.003,.003,.002]},
+ h400:{n:'Pro 400H',d:'Pastel, minty greens',con:-.04,sat:.88,fd:.2,hs:{r:-3,y:8,g:22,a:-4,b:-6},ss:{o:.94,y:.78,g:.68,a:.95,b:.82},ls:{o:.07,g:.08,b:.12},st:[-.005,.007,.007],ht:[.005,.004,.002]},
+ velvia50:{n:'Velvia 50',d:'Vivid landscapes',con:.24,sat:1.2,hs:{y:-3,g:-2,b:2},ss:{r:1.06,o:1.02,g:1.12,b:1.08,m:1.02},ls:{g:-.08,a:-.08,b:-.14},st:[.004,0,.006]},
+ ektar:{n:'Ektar 100',d:'Clean, punchy colour',con:.19,sat:1.13,hs:{r:2,y:-3,g:4,b:-7},ss:{r:1.08,o:1.02,y:1.04,g:.94,a:1.08,b:1.06},ls:{r:-.04,g:-.06,b:-.1},st:[-.004,.001,.006],ht:[.004,.002,-.001]},
+ cine800:{n:'800T',d:'Night glow, teal shade',con:.12,sat:.96,fd:.16,hal:1,hs:{g:14,a:-3,b:-12},ss:{o:1.02,y:.9,g:.72,a:1.05,b:1},ls:{o:.04},st:[-.02,.007,.02],ht:[.01,.004,-.004]},
+ cinema:{n:'Cinema',d:'Muted film drama',con:.05,sat:.76,fd:.22,hs:{y:-4,g:-6,a:-4,b:-12},ss:{o:1.08,y:.85,g:.7,b:.85},ls:{o:.03,g:-.05,b:-.05},st:[-.012,.004,.011],ht:[.012,.006,-.006]},
+ skip:{n:'Bleach bypass',d:'Silver, high contrast',con:.3,sat:.46,bb:.5,ss:{o:1.12},st:[-.002,.002,.006],ht:[.004,.003,-.001]},
+ everyday:{n:'Reala',d:'Natural, a bit better',con:.12,sat:1.03,fd:.05,hs:{g:-4,b:-4},ss:{g:.88,m:.94},ls:{o:.03,b:-.05},ht:[.004,.002,-.002]},
+ provia100:{n:'Provia 100F',d:'Clean slide film',con:.17,sat:1.08,hs:{b:-3},ss:{g:.94},ls:{g:-.03,b:-.08},st:[0,0,.004]},
+ trix:{n:'Tri-X 400',d:'Bold classic B&W',mono:1,mw:[.36,.52,.12],con:.62,fd:.03},
+ hp:{n:'HP5 Plus',d:'Soft documentary B&W',mono:1,mw:[.3,.56,.14],con:.3,fd:.13},
+ redf:{n:'Acros + red',d:'Dark skies, drama',mono:1,mw:[.72,.3,-.02],con:.48},
 };
-for(const k in SIMS){const s=SIMS[k];SIMS[k]={con:0,toe:0,sat:1,st:[0,0,0],ht:[0,0,0],mono:0,mw:[.2126,.7152,.0722],bb:0,sep:0,...s,hs:arr(s.hs,0),ss:arr(s.ss,1),ls:arr(s.ls,0)}}
+for(const k in SIMS){const s=SIMS[k];SIMS[k]={con:0,toe:0,sat:1,fd:0,hal:0,st:[0,0,0],ht:[0,0,0],mono:0,mw:[.2126,.7152,.0722],bb:0,sep:0,...s,hs:arr(s.hs,0),ss:arr(s.ss,1),ls:arr(s.ls,0)}}
 const SIM_ORDER=Object.keys(SIMS).filter(k=>k!=='none');
 
-const R0={sim:'provia',dr:100,hi:0,sh:0,color:0,sharp:0,nr:0,clar:0,grain:0,cce:0,ccb:0,wb:'Auto',k:5500,wr:0,wbb:0,exp:0,mwc:0,mmg:0};
+const R0={fix:1,sim:'provia',dr:100,hi:0,sh:0,color:0,sharp:0,nr:0,clar:0,grain:0,cce:0,ccb:0,wb:'Auto',k:5500,wr:0,wbb:0,exp:0,mwc:0,mmg:0};
 const GRAIN=['Off','Weak, Small','Weak, Large','Strong, Small','Strong, Large'];
 const LVL=['Off','Weak','Strong'];
 const WBM=['Auto','Daylight','Shade','Fluorescent 1','Fluorescent 2','Fluorescent 3','Incandescent','Kelvin'];
@@ -449,25 +468,25 @@ const WBK={Auto:5500,Daylight:5500,Shade:7500,'Fluorescent 1':6300,'Fluorescent 
 const rec=(id,n,o)=>({id,n,r:{...R0,...o}});
 const RECIPES=[
  rec('original','Original',{sim:'none'}),
- rec('portra400','Kodak Portra 400',{sim:'chrome',dr:400,hi:-1,sh:-1,color:2,sharp:-2,nr:-4,clar:-2,grain:3,cce:2,ccb:1,wb:'Kelvin',k:5200,wr:1,wbb:-6,exp:1}),
- rec('kodachrome64','Kodachrome 64',{sim:'chrome',dr:100,sh:1,color:2,sharp:1,nr:-4,clar:3,grain:1,cce:2,wb:'Daylight',wr:2,wbb:-5}),
- rec('gold200','Kodak Gold 200',{sim:'chrome',dr:400,sh:-1,color:4,sharp:-2,nr:-4,clar:-2,grain:3,cce:2,ccb:2,wb:'Daylight',wr:3,wbb:-5,exp:1}),
- rec('reggie','Reggie’s Portra',{sim:'chrome',dr:400,hi:-1,sh:-1,color:2,sharp:-2,nr:-4,grain:1,cce:2,wb:'Auto',wr:2,wbb:-4,exp:1}),
- rec('americana','Nostalgic Americana',{sim:'nostalgic',dr:400,hi:-1,sh:-1,color:2,sharp:-2,nr:-4,clar:-2,grain:3,cce:2,ccb:1,wb:'Auto',wr:2,wbb:-4,exp:1}),
- rec('superia800','Superia 800',{sim:'classicneg',dr:400,hi:-1,sh:1,color:3,sharp:-2,nr:-4,clar:-2,grain:4,cce:2,ccb:1,wb:'Auto',wr:1,wbb:-2,exp:1}),
- rec('pacific','Pacific Blues',{sim:'classicneg',dr:400,hi:-1,color:2,sharp:-1,nr:-4,grain:3,cce:1,ccb:2,wb:'Kelvin',k:5900,wr:-1,wbb:2,exp:1}),
- rec('pro400h','Pro 400H',{sim:'pronegstd',dr:400,hi:-1,sh:-2,color:2,sharp:-2,nr:-4,clar:-2,grain:1,cce:1,wb:'Kelvin',k:6300,wr:-1,wbb:-1,exp:2}),
- rec('velvia50','Velvia 50 Slide',{sim:'velvia',dr:100,sh:1,color:2,nr:-4,grain:1,cce:2,ccb:2,wb:'Daylight',wr:1,wbb:-2}),
- rec('ektar100','Kodak Ektar 100',{sim:'velvia',dr:200,hi:-1,color:1,nr:-4,grain:1,cce:2,ccb:1,wb:'Daylight',wr:1,wbb:-3}),
- rec('cinestill','Cinestill 800T',{sim:'eterna',dr:400,sh:2,color:4,sharp:-2,nr:-4,clar:-3,grain:4,cce:1,ccb:1,wb:'Kelvin',k:4000,wr:-1,wbb:-2,exp:1}),
- rec('eternacine','Eterna Cinema',{sim:'eterna',dr:400,hi:-1,sh:-1,color:1,sharp:-2,nr:-4,grain:1,wb:'Auto',wbb:-1}),
- rec('bleach','Bleach Bypass',{sim:'bleach',dr:200,hi:1,sh:2,sharp:1,nr:-4,clar:2,grain:3,wb:'Daylight',wr:1,wbb:-1}),
- rec('reala','Reala Everyday',{sim:'reala',dr:200,hi:-1,color:1,sharp:-1,nr:-4,grain:1,cce:1,ccb:1,wb:'Auto',wr:1,wbb:-2}),
- rec('provia','Provia Standard',{sim:'provia'}),
- rec('trix400','Kodak Tri-X 400',{sim:'acrosye',dr:200,hi:2,sh:3,sharp:1,nr:-4,clar:3,grain:4,mwc:1,exp:1}),
- rec('hp5','Ilford HP5 Plus',{sim:'acros',dr:400,sh:2,sharp:-1,nr:-4,grain:4,exp:1}),
- rec('acrosred','Acros Red Filter',{sim:'acrosr',dr:200,hi:1,sh:2,clar:2,grain:3}),
- rec('sepia','Sepia Print',{sim:'sepia',dr:400,hi:-1,grain:3}),
+ rec('portra400','Kodak Portra 400',{sim:'portra',dr:400,hi:-.5,grain:1,clar:-1,nr:-2,wr:1,wbb:-2}),
+ rec('gold200','Kodak Gold 200',{sim:'gold',dr:400,hi:-.5,grain:3,clar:-1,nr:-2,exp:1,wr:2,wbb:-5}),
+ rec('reggie','Reggie’s Portra',{sim:'reggie',dr:400,hi:-1,grain:1,clar:-1,nr:-2,exp:2,wr:1,wbb:-1}),
+ rec('kodachrome64','Kodachrome 64',{sim:'kchrome',dr:200,hi:-.5,clar:1,grain:1,nr:-2,cce:1,wr:1,wbb:-2}),
+ rec('americana','Nostalgic Americana',{sim:'americana',dr:400,hi:-1,grain:3,clar:-1,nr:-2,wr:2,wbb:-4}),
+ rec('superia800','Superia 800',{sim:'superia',dr:200,hi:-.5,grain:3,nr:-2,wr:1,wbb:0}),
+ rec('pacific','Pacific Blues',{sim:'pacific',dr:200,hi:-.5,grain:1,nr:-2,wr:-1,wbb:2}),
+ rec('pro400h','Pro 400H',{sim:'h400',dr:400,hi:-1,grain:1,clar:-1,nr:-2,exp:2,wr:0,wbb:1}),
+ rec('velvia50','Velvia 50 Slide',{sim:'velvia50',dr:200,hi:-.5,cce:1,ccb:1,nr:-2,wr:0,wbb:-1}),
+ rec('ektar100','Kodak Ektar 100',{sim:'ektar',dr:200,hi:-.5,cce:1,nr:-2,wr:1,wbb:-1}),
+ rec('cinestill','Cinestill 800T',{sim:'cine800',dr:400,hi:-.5,grain:3,clar:-1,nr:-2,wr:-2,wbb:4}),
+ rec('eternacine','Eterna Cinema',{sim:'cinema',dr:400,hi:-1,grain:1,nr:-2}),
+ rec('bleach','Bleach Bypass',{sim:'skip',dr:400,clar:1,grain:3,nr:-2}),
+ rec('reala','Reala Everyday',{sim:'everyday',dr:200,hi:-.5,nr:-1,wr:1,wbb:-1}),
+ rec('provia','Provia Standard',{sim:'provia100',dr:200,hi:-.5,nr:-1}),
+ rec('trix400','Kodak Tri-X 400',{sim:'trix',dr:200,exp:1,clar:2,grain:4,nr:-2}),
+ rec('hp5','Ilford HP5 Plus',{sim:'hp',dr:400,grain:3,nr:-2,exp:1}),
+ rec('acrosred','Acros Red Filter',{sim:'redf',dr:200,hi:-.5,clar:2,grain:1,nr:-2}),
+ rec('sepia','Sepia Print',{sim:'sepia',dr:400,hi:-.5,clar:-1,grain:3,nr:-2}),
 ];
 const TOOLS=[
  ['ex','Exposure','Light'],['co','Contrast','Light'],['hl','Highlights','Light'],['sh','Shadows','Light'],['wh','Whites','Light'],['bl','Blacks','Light'],
@@ -495,22 +514,26 @@ let src=null;   // {kind,w,h,el,file,name,sample,url}
 let item=null;  // library record being edited {id,kind,name,created}
 let trim={s:0,e:0};
 
+/* Recipe settings, adjustments and the photo's own correction become shader inputs.
+   Amounts suit iPhone photos, which arrive already brightened, sharpened and saturated. */
 function pipe(r,a,m,s){
  const sm=SIMS[r.sim]||SIMS.none,mx=(x,id)=>id+(x-id)*s;
- const K=r.wb==='Kelvin'?r.k:(WBK[r.wb]||5500),t=Math.log2(K/5500)*s,fl=r.wb.startsWith('Fl')?.035*s:0;
- let g=[(1+t*.32)*(1+.025*r.wr*s)*(1+a.tp*.0016+a.ti*.0004),(1-fl)*(1-a.ti*.0012),(1-t*.32)*(1+.025*r.wbb*s)*(1-a.tp*.0016+a.ti*.0004)];
+ const film=r.sim==='none'?0:1,fx=film&&r.fix!==0&&src?.fix?src.fix:{ev:0,bp:0,wp:0,co:0,g:[1,1,1]};
+ const K=r.wb==='Kelvin'?r.k:(WBK[r.wb]||5500),t=Math.log2(K/5500)*s,fl=r.wb.startsWith('Fl')?.06*s:0;
+ let g=[(1+t*.4)*(1+.022*r.wr*s)*(1+a.tp*.0036+a.ti*.0009),(1-fl)*(1-a.ti*.0026),(1-t*.4)*(1+.022*r.wbb*s)*(1-a.tp*.0036+a.ti*.0009)].map((x,i)=>Math.max(.1,x)*fx.g[i]**s);
  const gl_=g[0]*.2126+g[1]*.7152+g[2]*.0722;g=g.map(x=>x/gl_);
  return{
-  gain:g,ex:r.exp/3*s+a.ex/50,dr:({100:0,200:.35,400:.7}[r.dr]||0)*s,
-  co:sm.con*s+a.co/100,hlT:r.hi*.04*s+a.hl*.0026,shT:a.sh*.0024-(r.sh*.035+sm.toe)*s,wh:a.wh/100,bl:a.bl/100,
-  sat:mx(sm.sat,1)*(1+r.color*.08*s)*(1+a.sa/100),vib:a.vb/100,
+  film:film*s,hal:sm.hal*s,fbp:fx.bp*s,fwp:fx.wp*s,
+  gain:g,ex:r.exp*.11*s+a.ex/50+fx.ev*s,dr:({100:0,200:.1,400:.2}[r.dr]||0)*s,
+  co:(sm.con+fx.co)*s+a.co/100,hlT:r.hi*.035*s+a.hl*.0026,shT:a.sh*.0024-(r.sh*.025+sm.toe)*s,wh:a.wh/100,bl:a.bl/100,
+  sat:mx(sm.sat,1)*(1+r.color*.05*s)*(1+a.sa/100),vib:a.vb/100,
   hs:sm.hs.map((x,i)=>x*s+m.h[i]*.3),ss:sm.ss.map((x,i)=>mx(x,1)*(1+m.s[i]/100)),ls:sm.ls.map((x,i)=>x*s+m.l[i]*.0035),
   cce:r.cce/2*s,ccb:r.ccb/2*s,st:sm.st.map(x=>x*s),ht:sm.ht.map(x=>x*s),
   mono:Math.max(sm.mono*s,a.mo/100),mw:sm.mono?sm.mw:[.2126,.7152,.0722],
-  tone:(()=>{const wc=(r.mwc+sm.sep*7)*s,mg=r.mmg*s;return[wc*.012+mg*.005,-mg*.01,-wc*.014+mg*.005]})(),
-  bb:sm.bb*s,fd:a.fd/100,vg:a.vg/100,
-  gr:[0,.18,.2,.36,.4][r.grain]*s+a.gr/100,big:r.grain===2||r.grain===4,
-  sk:(r.sharp*.1-r.nr*.03)*s+a.sp/100,cl:r.clar/5*.5*s+a.cl/100,
+  tone:(()=>{const wc=(r.mwc+sm.sep*6)*s,mg=r.mmg*s;return[wc*.012+mg*.005,-mg*.01+sm.sep*.008*s,-wc*.014+mg*.005]})(),
+  bb:sm.bb*s,fd:sm.fd*s+a.fd/100,vg:a.vg/100,
+  gr:[0,.2,.22,.34,.4][r.grain]*s+a.gr/100,big:r.grain===2||r.grain===4,
+  sk:(r.sharp*.1-r.nr*.03)*s+a.sp/100,cl:r.clar/5*.4*s+a.cl/100,
   shA:a.shA/100,shH:a.shH/360,hiA:a.hiA/100,hiH:a.hiH/360
  };
 }
@@ -522,15 +545,25 @@ let gl=cv.getContext('webgl2',{preserveDrawingBuffer:true,premultipliedAlpha:fal
 const gl2=!!gl;
 if(!gl)gl=cv.getContext('webgl',{preserveDrawingBuffer:true,premultipliedAlpha:false});
 const VS=`attribute vec2 a;varying vec2 v;void main(){v=a*.5+.5;gl_Position=vec4(a,0.,1.);}`;
-const FS=`precision highp float;varying vec2 v;uniform sampler2D t;uniform vec4 crop;uniform vec2 px,cr,gres;uniform float orig,seed;
+const FS=`precision highp float;varying vec2 v;uniform sampler2D t;uniform vec4 crop;uniform vec2 px,cr,gres;uniform float orig,seed,gk;
 uniform vec3 gain,st,ht,mw,tone;
-uniform float ex,dr,co,hlT,shT,wh,bl,sat,vib,cce,ccb,mono,bb,fd,vg,gr,sk,cl,shA,shH,hiA,hiH;
+uniform float ex,dr,co,hlT,shT,wh,bl,sat,vib,cce,ccb,mono,bb,fd,vg,gr,sk,cl,shA,shH,hiA,hiH,film,hal,fbp,fwp;
 uniform float hs[8],ss[8],ls[8],hc[8];
 float L(vec3 c){return dot(c,vec3(.2126,.7152,.0722));}
 vec3 hue(float h){return clamp(abs(mod(h*6.+vec3(0.,4.,2.),6.)-3.)-1.,0.,1.);}
-vec3 rgb2hsv(vec3 c){vec4 K=vec4(0.,-1./3.,2./3.,-1.);vec4 p=mix(vec4(c.bg,K.wz),vec4(c.gb,K.xy),step(c.b,c.g));vec4 q=mix(vec4(p.xyw,c.r),vec4(c.r,p.yzx),step(p.x,c.r));float d=q.x-min(q.w,q.y);return vec3(abs(q.z+(q.w-q.y)/(6.*d+1e-10)),d/(q.x+1e-10),q.x);}
-vec3 hsv2rgb(vec3 c){vec3 p=abs(fract(c.xxx+vec3(1.,2./3.,1./3.))*6.-3.);return c.z*mix(vec3(1.),clamp(p-1.,0.,1.),c.y);}
+float hueOf(vec3 c){float a=max(max(c.r,c.g),c.b),d=a-min(min(c.r,c.g),c.b)+1e-6;return 60.*(a==c.r?mod((c.g-c.b)/d,6.):a==c.g?(c.b-c.r)/d+2.:(c.r-c.g)/d+4.);}
+// OKLab: colour changes that leave brightness alone
+vec3 toLab(vec3 c){c=pow(max(vec3(.4122215*c.r+.5363325*c.g+.0514460*c.b,.2119035*c.r+.6806995*c.g+.1073970*c.b,.0883025*c.r+.2817188*c.g+.6299787*c.b),0.),vec3(1./3.));
+ return vec3(.2104543*c.x+.7936178*c.y-.0040720*c.z,1.9779985*c.x-2.4285922*c.y+.4505937*c.z,.0259040*c.x+.7827718*c.y-.8086758*c.z);}
+vec3 toRgb(vec3 o){vec3 q=vec3(o.x+.3963378*o.y+.2158038*o.z,o.x-.1055613*o.y-.0638542*o.z,o.x-.0894842*o.y-1.2914855*o.z);q=q*q*q;
+ return vec3(4.0767417*q.x-3.3077116*q.y+.2309700*q.z,-1.2684380*q.x+2.6097574*q.y-.3413193*q.z,-.0041961*q.x-.7034186*q.y+1.7076147*q.z);}
+// out-of-range colours darken and soften slightly instead of clipping to a different hue
+vec3 fitc(vec3 c){float top=max(max(c.r,c.g),c.b);if(top>1.)c*=mix(1.,1./top,.75);float l=clamp(L(c),0.,1.);vec3 d=c-l;float k=1.;
+ vec3 hi=(1.-l)/max(d,1e-5),lo=-l/min(d,-1e-5);k=min(k,min(min(hi.r,hi.g),hi.b));k=min(k,min(min(lo.r,lo.g),lo.b));return l+d*k;}
+float h1(vec2 p){vec3 q=fract(vec3(p.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
+float ns(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h1(i),h1(i+vec2(1.,0.)),f.x),mix(h1(i+vec2(0.,1.)),h1(i+1.),f.x),f.y)-.5;}
 vec3 tx(vec2 u){return texture2D(t,u).rgb;}
+float curve(float x,float k){return k>0.?mix(x,x*x*(3.-2.*x),k):(x-.5)*(1.+k*.55)+.5;}
 void main(){
  vec2 uv=crop.xy+v*crop.zw;
  vec3 c=tx(uv);
@@ -539,32 +572,50 @@ void main(){
  if(cl!=0.){float b=0.;
   for(int i=0;i<8;i++){float a=float(i)*.785398;vec2 d=vec2(cos(a),sin(a));b+=L(tx(uv+d*cr))+L(tx(uv+d*cr*.5));}
   b/=16.;float l0=L(c);float m=1.-pow(abs(l0*2.-1.),2.);c+=(l0-b)*cl*1.4*m;}
- c*=gain;
- c=pow(max(c,0.),vec3(2.2))*exp2(ex);
- c=c*(1.+dr)/(1.+dr*c);
- c=pow(c,vec3(1./2.2));
- float bp=-bl*.07,wp=1.-wh*.14;c=(c-bp)/(wp-bp);
- float l=L(c);c+=shT*(1.-smoothstep(0.,.55,l))+hlT*smoothstep(.45,1.,l);
+ // light: the film's white balance eases off in the brightest areas so whites stay white
+ float l=L(c);vec3 g=mix(gain,vec3(1.),smoothstep(.62,.98,l)*.8*film);
+ g=mix(g,vec3(1.),film*.6*smoothstep(0.,.12,c.b-c.r)*smoothstep(.4,.65,l));
+ c=pow(max(c,0.),vec3(2.2))*g;
+ if(hal>0.){float b=0.;
+  for(int i=0;i<12;i++){float a=float(i)*.5236;vec2 d=vec2(cos(a),sin(a))*cr;b+=smoothstep(.8,1.,L(tx(uv+d*1.1)))+smoothstep(.8,1.,L(tx(uv+d*2.4)))*.7;}
+  b/=20.4;b*=1.-.9*b;c+=vec3(.6,.12,.03)*b*hal*(1.-smoothstep(.55,.95,l));}
+ float e=exp2(ex);c=c*e*(1.+dr)/(1.+dr*c*e);
+ c=pow(max(c,0.),vec3(1./2.2));
+ // shoulder: brightening bends highlights over instead of clipping them
+ float w=pow(max(e*(1.+dr)/(1.+dr*e),1.),1./2.2),kn=.62;
+ if(w>1.001){float m=(w-kn)/(1.-kn);vec3 q=clamp((c-kn)/(w-kn),0.,1.);c=mix(c,kn+(1.-kn)*(1.-pow(1.-q,vec3(m))),step(kn,c));}
+ float bp=fbp-bl*.07,wp=1.-wh*.14-fwp;c=(c-bp)/(wp-bp);
+ l=L(c);c+=shT*(1.-smoothstep(0.,.55,l))*(film>0.?smoothstep(-.05,.18,l):1.)+hlT*smoothstep(.45,1.,l)*(hlT<0.&&film>0.?1.-.6*smoothstep(.8,1.,l):1.);
  c=clamp(c,0.,1.);
- c=co>0.?mix(c,c*c*(3.-2.*c),co):(c-.5)*(1.+co*.55)+.5;
- c=clamp(c,0.,1.);
- vec3 h=rgb2hsv(c);float H=h.x*360.,ws=0.,dh=0.,ds=0.,dl=0.,wb=0.;
- for(int i=0;i<8;i++){float d=abs(mod(H-hc[i]+540.,360.)-180.);float w=max(0.,1.-d/45.);ws+=w;dh+=w*hs[i];ds+=w*ss[i];dl+=w*ls[i];if(i==5)wb=w;}
+ // contrast: half per colour, half on brightness, so colours do not turn harsh
+ {float a=L(c),b=curve(a,co);vec3 p=vec3(curve(c.r,co),curve(c.g,co),curve(c.b,co)),q=c*(b/max(a,1e-4));c=clamp(mix(p,fitc(q),.5*film),0.,1.);}
+ float H=hueOf(c),ws=0.,dh=0.,ds=0.,dl=0.,wb=0.;
+ for(int i=0;i<8;i++){float d=abs(mod(H-hc[i]+540.,360.)-180.);float k=max(0.,1.-d/45.);ws+=k;dh+=k*hs[i];ds+=k*ss[i];dl+=k*ls[i];if(i==5)wb=k;}
  dh/=ws;ds/=ws;dl/=ws;wb/=ws;
- h.x=fract(h.x+dh/360.+1.);h.y=clamp(h.y*ds,0.,1.);h.z*=1.+dl*h.y;
- h.z*=1.-cce*.2*h.y*h.y-ccb*.28*wb*h.y;h.y=clamp(h.y*(1.+cce*.08),0.,1.);
- c=hsv2rgb(h);
- l=L(c);float s=max(max(c.r,c.g),c.b)-min(min(c.r,c.g),c.b);
- c=mix(vec3(l),c,max(0.,sat+vib*(1.-s)*1.3));
- l=L(c);c+=st*3.*(1.-smoothstep(0.,.6,l))+ht*3.*smoothstep(.4,1.,l);
+ vec3 o=toLab(pow(c,vec3(2.2)));float C=length(o.yz),A=C>1e-4?atan(o.z,o.y):0.,sc=min(C/.2,1.);
+ // skin: hold its hue in a healthy range and keep strong films from over-cooking it
+ float sd=abs(A-.93),skin=(1.-smoothstep(.28,.62,sd))*smoothstep(.015,.05,C)*(1.-smoothstep(.13,.19,C))*film;
+ A+=dh*.0174533*(1.-.7*skin);A=mix(A,.93,skin*.3);
+ float sS=max(0.,sat+vib*(1.-sc)*1.3),C2=C*ds*sS;
+ C2=mix(C2,C*clamp(ds*sS,.8,1.04),skin*.8);
+ o.x*=1.+(dl-cce*.09*sc-ccb*.16*wb)*sc;C2*=1.+cce*.06;
+ if(film>0.)C2=mix(C2,C2>.14?.14+.11*(1.-exp(-(C2-.14)/.11)):C2,film); // dye limit: no neon
+ // reds look pinker as they lose strength, so lean them back towards orange
+ A+=.55*film*max(0.,1.-C2/max(C,1e-4))*(1.-smoothstep(.2,.55,abs(A-.38)))*(1.-skin);
+ // pale skies: keep their blue instead of letting warm films grey it out
+ float sky=film*smoothstep(.004,.045,-o.z)*smoothstep(.45,.7,o.x);C2*=1.+.38*sky*(1.-smoothstep(.07,.15,C));
+ c=pow(clamp(fitc(toRgb(vec3(o.x,cos(A)*C2,sin(A)*C2))),0.,1.),vec3(1./2.2));
+ l=L(c);float top=1.-smoothstep(.86,1.,l)*.85;
+ c+=st*3.*(1.-smoothstep(0.,.6,l))*smoothstep(-.06,.12,l)*(1.-.65*skin)+ht*3.*smoothstep(.4,.85,l)*top*(1.-.8*sky);
  c+=(hue(shH)-.5)*shA*.38*(1.-smoothstep(0.,.6,l));c+=(hue(hiH)-.5)*hiA*.32*smoothstep(.4,1.,l);
  float m=clamp(dot(c,mw)/(mw.r+mw.g+mw.b),0.,1.);
  c=mix(c,vec3(m)+tone*4.*m*(1.-m),mono);
+ c=clamp(c,0.,1.);
  l=L(c);vec3 ov=mix(2.*c*l,1.-2.*(1.-c)*(1.-l),step(.5,l));c=mix(c,ov,bb);
- c=c*(1.-fd*.2)+fd*.12;
+ c=c*(1.-fd*.2)+fd*.12+fd*.06*film*c;
  vec2 q=v-.5;c*=1.-vg*smoothstep(.12,.95,dot(q,q)*2.)*.8;
- float n=fract(sin(dot(floor(v*gres)+seed,vec2(12.9898,78.233)))*43758.5453)-.5;
- c+=n*gr*.2*(1.-abs(L(c)*2.-1.)*.6);
+ if(gr>0.){vec2 p=v*gres+fract(seed*vec2(.731,.417))*211.;float n=ns(p)+.6*ns(p*2.03+37.);l=L(c);
+  c+=n*gr*gk*.26*(.25+2.4*l*(1.-l));}
  gl_FragColor=vec4(clamp(c,0.,1.),1.);
 }`;
 function sh_(type,s){const o=gl.createShader(type);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(o));return o}
@@ -574,8 +625,8 @@ gl.linkProgram(prog);gl.useProgram(prog);
 const buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);
 gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
 const al=gl.getAttribLocation(prog,'a');gl.enableVertexAttribArray(al);gl.vertexAttribPointer(al,2,gl.FLOAT,false,0,0);
-const F1='ex dr co hlT shT wh bl sat vib cce ccb mono bb fd vg gr sk cl shA shH hiA hiH'.split(' '),F3='gain st ht mw tone'.split(' '),FA='hs ss ls'.split(' ');
-const U={};['t','crop','px','cr','gres','orig','seed','hc',...F1,...F3,...FA].forEach(n=>U[n]=gl.getUniformLocation(prog,n));
+const F1='ex dr co hlT shT wh bl sat vib cce ccb mono bb fd vg gr sk cl shA shH hiA hiH film hal fbp fwp'.split(' '),F3='gain st ht mw tone'.split(' '),FA='hs ss ls'.split(' ');
+const U={};['t','crop','px','cr','gres','orig','seed','gk','hc',...F1,...F3,...FA].forEach(n=>U[n]=gl.getUniformLocation(prog,n));
 gl.uniform1fv(U.hc,BANDS.map(b=>b[1]));
 const tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);
 gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);
@@ -606,9 +657,9 @@ function draw(W,H,r,P,orig,seed){
 function shade(W,H,r,P,orig,seed){
  gl.viewport(0,0,W,H);
  gl.uniform4f(U.crop,r.x,1-r.y-r.h,r.w,r.h);
- gl.uniform2f(U.px,r.w/W,r.h/H);
+ const sh=Math.min(W,H);gl.uniform2f(U.px,r.w*sh/W/1080,r.h*sh/H/1080);
  const ry=.009*r.h;gl.uniform2f(U.cr,ry*src.h/src.w,ry);
- const gb=P.big?700:1300;gl.uniform2f(U.gres,gb,gb*H/W);
+ const gb=P.big?560:860;gl.uniform2f(U.gres,gb*W/sh,gb*H/sh);gl.uniform1f(U.gk,Math.min(1,sh/gb));
  gl.uniform1f(U.orig,orig?1:0);gl.uniform1f(U.seed,seed||0);
  for(const k of F1)gl.uniform1f(U[k],P[k]);
  for(const k of F3)gl.uniform3fv(U[k],P[k]);
@@ -651,7 +702,7 @@ function setBadge(){
 /* ================= film tab ================= */
 function buildTiles(){
  $('tiles').innerHTML=`<button class="tile" id="newRec"><div class="nb">+</div><span>New</span><small>Make a recipe</small></button>`+
-  allRecipes().map(p=>`<button class="tile" data-id="${esc(p.id)}" aria-pressed="${p.id===S.rec}"><canvas width="152" height="152"></canvas><span>${esc(p.n)}</span><small class="${p.c?'my':''}">${p.c?'My recipe':esc(p.r.sim==='none'?'No film':SIMS[p.r.sim].n)}</small></button>`).join('');
+  allRecipes().map(p=>`<button class="tile" data-id="${esc(p.id)}" aria-pressed="${p.id===S.rec}"><canvas width="152" height="152"></canvas><span>${esc(p.n)}</span><small class="${p.c?'my':''}">${p.c?'My recipe':esc(p.r.sim==='none'?'No film':SIMS[p.r.sim].d||SIMS[p.r.sim].n)}</small></button>`).join('');
  thumbs();
 }
 function thumbs(){
@@ -703,6 +754,7 @@ const RROWS=[
  ['grain','Grain effect',[0,1,2,3,4],v=>GRAIN[v]],
  ['cce','Color chrome effect',[0,1,2],v=>LVL[v],()=>!isMono()],
  ['ccb','Color chrome FX blue',[0,1,2],v=>LVL[v],()=>!isMono()],
+ ['fix','iPhone photo fix',[0,1],v=>v?'On':'Off'],
  ['wb','White balance',WBM,v=>v],
  ['k','Kelvin',rng(2500,10000,100),v=>v+'K',()=>S.r.wb==='Kelvin'],
  ['wr','WB shift red',rng(-9,9,1),sg],
@@ -1220,6 +1272,8 @@ function aiPlan(a){
  if(!(a.warm>.15))adj.tp=Math.round(clamp(-a.castWarm*120,-20,20));
  adj.ti=Math.round(clamp(a.castGreen*150,-12,12));
  if(a.sat<.18&&a.sat>=.08)adj.vb=15;
+ // films already correct the photo themselves: only add what is left
+ const f=src.fix;if(f){adj.ex=Math.round((adj.ex/50-f.ev)*25);adj.tp=Math.round(adj.tp*.4);adj.ti=Math.round(adj.ti*.4);if(f.bp>.02)adj.bl=0;adj.co=Math.round(adj.co*.5);adj.hl=Math.round(adj.hl*.5);adj.sh=Math.round(adj.sh*.6)}
  return{picks:P,why,adj};
 }
 $('aiBtn').onclick=()=>{
@@ -1231,7 +1285,7 @@ $('aiBtn').onclick=()=>{
    if(key===aiKey&&aiPicks.length)aiIdx=(aiIdx+1)%aiPicks.length;
    else{aiPlanCur=aiPlan(analyse());aiPicks=aiPlanCur.picks;aiIdx=0;aiKey=key}
    const id=aiPicks[aiIdx],p=recipeById(id);
-   applyRecipe(id);S.str=.85;S.adj={...aiPlanCur.adj};S.mix=MIX0();S.ai=p.n;
+   applyRecipe(id);S.str=1;S.adj={...aiPlanCur.adj};S.mix=MIX0();S.ai=p.n;
    syncAll();render();commit();
    toast('✦ '+p.n+(aiIdx?' · option '+(aiIdx+1)+' of '+aiPicks.length:': '+aiPlanCur.why)+'. Tap AI again for another option',3400);
   }catch(e){console.warn(e);toast('AI edit could not read this image')}
@@ -1479,15 +1533,46 @@ document.addEventListener('dragover',e=>e.preventDefault());
 document.addEventListener('drop',e=>{e.preventDefault();const f=e.dataTransfer?.files[0];if(f){item=null;openMedia(f,{name:f.name}).then(saveNow).catch(()=>toast('Could not open that file'))}});
 
 function showEditor(){$('lib').hidden=true;$('ed').hidden=false}
+/* Looks at the whole photo once and works out a gentle correction for the film recipes:
+   brightness, the flat grey shadows of phone HDR, and part of any colour cast.
+   It depends only on the file, so the preview, the thumbnails and every export agree. */
+function adapt(s){
+ s.fix=null;
+ try{
+  const f=frameOf(s),k=128/Math.max(s.w,s.h),c=document.createElement('canvas');c.width=Math.max(8,Math.round(s.w*k));c.height=Math.max(8,Math.round(s.h*k));
+  const x=c.getContext('2d',{willReadFrequently:true});x.imageSmoothingQuality='high';x.drawImage(f,0,0,c.width,c.height);
+  const d=x.getImageData(0,0,c.width,c.height).data,n=d.length/4,Y=new Float32Array(n);let R=0,G=0,B=0,W=0;
+  for(let i=0,p=0;i<d.length;i+=4,p++){
+   const r=d[i]/255,g=d[i+1]/255,b=d[i+2]/255,mx=Math.max(r,g,b),sa=mx?(mx-Math.min(r,g,b))/mx:0;
+   Y[p]=.2126*r+.7152*g+.0722*b;
+   if(mx>.12&&mx<.985){const w=Math.exp(-((sa/.38)**2))*mx;W+=w;R+=w*r**2.2;G+=w*g**2.2;B+=w*b**2.2}
+  }
+  Y.sort();const q=p=>Y[Math.min(n-1,Math.floor(p*n))],lo=q(.01),mid=q(.5),hi=q(.97);
+  if(hi<.12)return; // black frame: nothing to judge
+  let ev=clamp(Math.log2(.43/Math.max(mid,.05)),-.8,1.3)*.38;
+  if(ev>0)ev*=clamp((1.02-hi)/.14,.35,1)*(mid<.14?.6:1);
+  if(hi<.75)ev+=Math.log2(.75/hi)*.75; // dim photo with room above its highlights
+  ev=Math.min(ev,1.1);
+  const bp=clamp((lo-.03)*.6,0,.07),co=clamp((.72-(hi-lo))*.35,0,.1);
+  const wp=hi<.3?0:clamp((.96-q(.99))*.8,0,.13); // dull whites: stretch towards bright
+  const sure=clamp(W/n/.12,0,1),g0=[R,G,B].map(v=>v/(W||1)),y=(g0[0]*.3+g0[1]*.5+g0[2]*.2)||1;
+  // warm light is often the point of the photo, so only part of it is removed; green and pink tints go further
+  const wm=Math.log(g0[0]/g0[2]||1)*.5,gn=Math.log(g0[1]/Math.sqrt(g0[0]*g0[2])||1);
+  const a=clamp((wm>0?wm*.18+Math.max(0,wm-.22)*.7:wm*.16),-.06,.28)*sure,b=clamp(gn*.5,-.06,.06)*sure;
+  s.fix={ev,bp,wp,co,g:W?[Math.exp(-a+b/3),Math.exp(-b*2/3),Math.exp(a+b/3)]:[1,1,1]};
+ }catch(e){console.warn(e)}
+}
 function releaseSrc(){if(src?.kind==='video'){src.el.pause();src.el.removeAttribute('src');try{src.el.load()}catch(e){}src.el.remove();URL.revokeObjectURL(src.url)}}
 async function openMedia(blob,o){
  const isVid=isVideo(blob,o.name);
  const s=isVid?await loadVideo(blob):await loadImage(blob);
  releaseSrc();
  if(actx&&isVid){try{actx.close()}catch(e){}actx=null;adest=null} // a new video element needs its own audio route
- s.file=blob;s.name=o.name;s.sample=!!o.sample;s.uid=Math.random().toString(36).slice(2);src=s;
+ s.file=blob;s.name=o.name;s.sample=!!o.sample;s.uid=Math.random().toString(36).slice(2);src=s;adapt(s);
  S=o.state?{...freshState(isVid?'9:16':'4:5'),...J(o.state)}:freshState(isVid?'9:16':'4:5');
  if(S.rec!==null&&!recipeById(S.rec))S.rec='original';
+ { // saved edits that use a built-in film untouched follow its current version
+  const p=recipeById(S.rec);if(p&&!p.c&&!S.mod)S.r={...R0,...p.r};else S.r={...R0,...S.r}}
  aiKey='';tsel=null;pvEnd=0;boxes.clear();preNew=null;matched=null;
  showEditor();
  stage.classList.toggle('video',isVid);

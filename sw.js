@@ -1,4 +1,4 @@
-const CACHE='grain-9e6b9a393cee',FONTS='grain-fonts';
+const CACHE='grain-1c17435aa87a',FONTS='grain-fonts';
 const FILES=["index.html", "sample.jpg", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
 self.addEventListener('install',e=>{
  self.skipWaiting();
